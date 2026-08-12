@@ -50,7 +50,6 @@ function renderProducts(products) {
     meta.className = "product-meta";
     meta.innerHTML = `
       <span><strong>優惠代碼：</strong>${promoCode}</span>
-      <span><strong>團購日期：</strong>${formatDate(startDate)} ～ ${formatDate(endDate)}</span>
     `;
 
     if (product.note) {

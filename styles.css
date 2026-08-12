@@ -258,6 +258,11 @@ img {
 }
 
 .panel-header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.panel-header {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -413,5 +418,52 @@ img {
 
   .social-button {
     min-width: 100%;
+  }
+}
+.coupon-guide-panel {
+  background: linear-gradient(180deg, #faf2ff 0%, #f5edff 100%);
+}
+
+.coupon-guide-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.coupon-guide-copy p,
+.coupon-guide-copy ol {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+.coupon-guide-copy ol {
+  padding-left: 1.4rem;
+}
+
+.coupon-guide-copy li {
+  margin-bottom: 0.8rem;
+}
+
+.coupon-guide-copy strong {
+  color: #4f3d70;
+}
+
+.coupon-guide-image {
+  padding: 1rem;
+  border: 1px solid rgba(124, 92, 202, 0.16);
+  border-radius: 24px;
+  background: #fff;
+}
+
+.coupon-guide-image img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(124, 92, 202, 0.08);
+}
+
+@media (max-width: 860px) {
+  .coupon-guide-grid {
+    grid-template-columns: 1fr;
   }
 }
