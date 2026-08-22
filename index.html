@@ -25,21 +25,42 @@
         </div>
       </header>
 
-      <!-- Removed duplicate empty social buttons; kept single linked row below -->
       <section class="panel social-panel">
-        <h2>社群媒體</h2>
+        <div class="social-heading">
+          <div>
+            <span class="section-kicker">Stay connected</span>
+            <h2>社群媒體</h2>
+          </div>
+          <span class="social-heading-mark" aria-hidden="true">✦</span>
+        </div>
         <div class="social-links">
           <a href="https://www.instagram.com/i2dayyy._?igsh=MWd0dDhpMzNtcXQ1Mw==" class="social-button instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-            <span>Instagram</span>
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="social-label"><strong>Instagram</strong><small>日常與幕後花絮</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
           <a href="https://youtube.com/@i2dayyy?si=r8ujoSXPfvfjwtb_" class="social-button youtube" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
-            <span>YouTube</span>
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.58 7.19a2.98 2.98 0 0 0-2.1-2.11C17.63 4.5 12 4.5 12 4.5s-5.63 0-7.48.58a2.98 2.98 0 0 0-2.1 2.11C1.84 9.05 1.84 12 1.84 12s0 2.95.58 4.81a2.98 2.98 0 0 0 2.1 2.11c1.85.58 7.48.58 7.48.58s5.63 0 7.48-.58a2.98 2.98 0 0 0 2.1-2.11c.58-1.86.58-4.81.58-4.81s0-2.95-.58-4.81ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+            </span>
+            <span class="social-label"><strong>YouTube</strong><small>影片內容與精彩片段</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
           <a href="https://www.tiktok.com/@l2day_?_r=1&_t=ZS-98ONPZ1PJ8a" class="social-button tiktok" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
-            <span>TikTok</span>
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 3h2.4c.22 1.4 1 2.63 2.1 3.48a6.1 6.1 0 0 0 3 1.12v2.45a8.47 8.47 0 0 1-5.08-1.64v6.8a5.3 5.3 0 1 1-4.58-5.24v2.52a2.83 2.83 0 1 0 2.12 2.72V3Z"/></svg>
+            </span>
+            <span class="social-label"><strong>TikTok</strong><small>短影片與遊戲日常</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
           <a href="https://discord.gg/p8CnTJAuYu" class="social-button discord" aria-label="Discord" target="_blank" rel="noopener noreferrer">
-            <span>Discord</span>
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.54 5.35A16.2 16.2 0 0 0 15.58 4l-.49 1a14.7 14.7 0 0 0-6.18 0l-.49-1a16.2 16.2 0 0 0-3.96 1.35C1.96 9.1 1.28 12.75 1.62 16.35a16.3 16.3 0 0 0 4.86 2.48l1.18-1.62a9.6 9.6 0 0 1-1.86-.9l.46-.35c3.58 1.68 7.45 1.68 10.99 0l.46.35c-.59.35-1.21.66-1.86.9l1.18 1.62a16.3 16.3 0 0 0 4.86-2.48c.4-4.18-.68-7.8-2.35-11ZM8.68 14.46c-1.08 0-1.97-1-1.97-2.23S7.58 10 8.68 10s1.98 1 1.97 2.23c0 1.23-.87 2.23-1.97 2.23Zm6.64 0c-1.08 0-1.97-1-1.97-2.23S14.22 10 15.32 10s1.98 1 1.97 2.23c0 1.23-.87 2.23-1.97 2.23Z"/></svg>
+            </span>
+            <span class="social-label"><strong>Discord</strong><small>加入社群一起聊天</small></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
@@ -65,28 +86,6 @@
         <p id="productsEmpty" class="empty-state hidden">
           目前尚無進行中的團購商品，請稍後回來查看。
         </p>
-      </section>
-
-      <section class="panel coupon-guide-panel">
-        <div class="panel-header">
-          <h2>折扣碼使用說明</h2>
-          <p>請在結帳頁面的「賣場折價券折抵」區輸入折扣碼 <strong>CW12</strong>，才能成功套用折扣。</p>
-        </div>
-        <div class="coupon-guide-grid">
-          <div class="coupon-guide-copy">
-            <p>結帳頁面通常包含三個折扣輸入區塊：</p>
-            <ol>
-              <li><strong>賣家折價券折抵</strong> ← 請在此處輸入折扣碼 <strong>CW12</strong></li>
-              <li>全站運費券折抵</li>
-              <li>全站折價券折抵</li>
-            </ol>
-            <p><strong>重要提示：</strong>請將折扣碼輸入在「賣家折價券折抵」區，這是正確的位置。</p>
-            <p>下面示意圖已圈選正確位置，並在圖片旁以文字標示，讓大家直接看圖就懂。</p>
-          </div>
-          <div class="coupon-guide-image">
-            <img src="images/zk.jpg" alt="示意圖：在賣場折價券折抵區輸入折扣碼的位置" />
-          </div>
-        </div>
       </section>
 
     </div>
