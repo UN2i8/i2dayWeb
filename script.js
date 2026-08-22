@@ -49,7 +49,8 @@ function renderProducts(products) {
     const meta = document.createElement("div");
     meta.className = "product-meta";
     meta.innerHTML = `
-      <span><strong>優惠代碼：</strong>${promoCode}</span>
+      <span class="promo-label">優惠代碼</span>
+      <strong class="promo-code">${promoCode}</strong>
     `;
 
     if (product.note) {
