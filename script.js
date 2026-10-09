@@ -74,7 +74,7 @@ function renderProducts(products) {
     status.className = "status-badge";
     status.textContent = "進行中";
 
-    action.appendChild(buyLink);
+    if (link) action.appendChild(buyLink);
     action.appendChild(status);
 
     content.appendChild(title);
