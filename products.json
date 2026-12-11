@@ -9,14 +9,5 @@
     "endDate": "2026-08-31",
     "note": "此折扣碼請輸入在結帳頁面的「賣家折價券折抵」區。",
     "status": "active"
-  },
-  {
-    "name": "混元電競 畢方麥克風",
-    "image": "images/bf.png",
-    "description": "平價又功能齊全，配備防噴網、觸碰式靜音、音量旋鈕與 RGB 燈效。",
-    "link": "https://reurl.cc/pYoQR8",
-    "promoCode": "CHAOS12",
-    "note": "領券方式：到首頁選擇「我的優惠券」，點擊「輸入優惠代碼」並輸入 CHAOS12 領取優惠券，領券後即可使用。",
-    "status": "active"
   }
 ]
